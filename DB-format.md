@@ -4,8 +4,8 @@ Todos los valores se serializan/deserializan en binario utilizando la librería 
 
 ## Key -> Value
 
-* “Usuarios” -> Lista de ids de usuarios (std::vector<std::string>)
+* “_Usuarios_” -> Lista de ids de usuarios (`std::vector<std::string>`)
 
-* “Usuario.xxx”  -> Usuario con id=xxx (class Usuario)
+* “_Usuario.xxx_”  -> Usuario con id=xxx (`class Usuario`)
 
-* “Conversation.xxx.yyy” -> Conversacion entre usuarios “xxx”, “yyy” (class Conversation)
+* “_Conversation.xxx.yyy_” -> Conversacion entre usuarios con ids “xxx”, “yyy” (`class Conversacion`)
